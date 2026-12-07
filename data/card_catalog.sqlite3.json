@@ -1,5 +1,5 @@
 {
-  "cards": 139574,
+  "cards": 141255,
   "languages": [
     "en",
     "fr",
@@ -13,8 +13,8 @@
     "th",
     "ko"
   ],
-  "builtAt": "2026-11-30T13:53:14+00:00",
-  "databaseBytes": 21970944,
-  "archiveBytes": 5799057,
-  "sha256": "22a4f02b1ac797e56095eb929c890b11ffd9144b5dc50388a42faba8ef08a53a"
+  "builtAt": "2026-12-07T13:41:24+00:00",
+  "databaseBytes": 22188032,
+  "archiveBytes": 5857856,
+  "sha256": "9a614380d4f8fe71d07cd7e8eca2cd0026afd95602150b2712423875edc59b67"
 }
